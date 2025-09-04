@@ -6,9 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          B.Tech CSE student at VIT with a CGPA of 7.89, strong in MERN stack development and experienced in both frontend and backend projects. Skilled in AWS, Python, and C++, and a Smart India Hackathon finalist with a proven track record of delivering impactful solutions
         </p>
       </div>
     </div>

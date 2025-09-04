@@ -89,10 +89,12 @@ const WhatIDo = () => {
             <div className="what-content-in">
               <h3>DEVELOP</h3>
               <h4>Description</h4>
-              <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae.
-              </p>
+             <p>
+  A modern 3D portfolio website designed using React, TypeScript, Three.js, and GSAP. 
+  Showcases interactive animations, smooth scroll effects, and responsive design to 
+  highlight projects, skills, and achievements in an engaging way.
+</p>
+
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
                 <div className="what-tags">JavaScript</div>
@@ -131,8 +133,7 @@ const WhatIDo = () => {
               <h3>DESIGN</h3>
               <h4>Description</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae
+              Developed an interactive 3D portfolio website using React, Three.js, and GSAP, showcasing skills and projects with smooth animations and realistic character modeling. Optimized for performance and responsiveness to deliver an engaging user experience across devices
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
@@ -144,6 +145,7 @@ const WhatIDo = () => {
                 <div className="what-tags">3D Animation</div>
                 <div className="what-tags">Character Design</div>
                 <div className="what-tags">Modelling</div>
+                <div className="what-tags">GSAP</div>
               </div>
               <div className="what-arrow"></div>
             </div>

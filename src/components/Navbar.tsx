@@ -46,11 +46,11 @@ const Navbar = () => {
           Logo
         </a>
         <a
-          href="mailto:example@mail.com"
+          href="mailto:veerabhaypratapsingh.as@gmail.com"
           className="navbar-connect"
           data-cursor="disable"
         >
-          example@mail.com
+          veerabhaypratapsingh.as@gmail.com
         </a>
         <ul>
           <li>
